@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://saludjays1502.github.io/.github/linearity-curve">  
+<a href="https://mayumemi0104.github.io/.github/linearity-curve">  
 <img src="https://img.shields.io/badge/Get_Linearity_Curve-darkgreen?style=for-the-badge&logo=apple" alt="Get Linearity Curve">  
 </a>  
 </div>  
